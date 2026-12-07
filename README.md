@@ -103,6 +103,8 @@ GitHub Actions Summary показывает общий итог, trigger, branch
 - сохранение scan/reachability/SBOM evidence;
 - блокировка новых или неподтверждённых fixable CRITICAL findings.
 
+Базовый image: `postgres:16.16-alpine3.24` (PostgreSQL 16.16, Alpine 3.24.4, `gosu` 1.20, `github.com/moby/sys/user` v0.4.1). Версия зафиксирована в `main.yml` и `container-security.yml`; при смене тега оба файла обновляются вместе.
+
 Подробности правил: [`SECURITY.md`](SECURITY.md).
 
 ## Telegram-уведомления
