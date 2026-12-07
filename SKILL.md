@@ -6,7 +6,7 @@ Demonstrate an observable PostgreSQL health signal: a real per-run database writ
 ## Working paths
 - Canonical project: `D:\SSD-HDD\QA\YTY_Project\GitHub\qa-docker-monitor`.
 - Canonical export: `C:\Users\YTY\Pictures\REPORT\qa-docker-monitor` (exactly two files).
-- Git: `main` @ `34b6e02271ec6a6a88b68c8ff7f680588562575a` (local commit, not yet pushed), no tags.
+- Git: `main` @ `e373f8f4ad991eca6d5d13d6e731014ce0fc2044` (local commit, not yet pushed), no tags.
 - Key files: `monitor.bat`, `tests/monitor-contract.ps1`, `tests/README.md`, `.github/workflows/main.yml`, `.github/workflows/container-security.yml`.
 
 ## Architecture

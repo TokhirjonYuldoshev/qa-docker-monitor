@@ -4,7 +4,7 @@
 - **Date/time of update:** 07.12.2026 (YTY MASTER permanent documentation/report/skill sync)
 - **Current version:** No version file or Git tag exists. Unversioned QA/DevOps project; PostgreSQL 16 service container baseline `postgres:16.16-alpine3.24`. `git describe --tags --always` = `6124392` before the security-image fix.
 - **Working directory:** `D:\SSD-HDD\QA\YTY_Project\GitHub\qa-docker-monitor`.
-- **Last checkpoint:** `main` @ `34b6e02271ec6a6a88b68c8ff7f680588562575a` (local, not yet pushed), one commit on top of `61243929829695fb0d910866301de6fc7559dd73`.
+- **Last checkpoint:** `main` @ `e373f8f4ad991eca6d5d13d6e731014ce0fc2044` (local, not yet pushed), one commit on top of `61243929829695fb0d910866301de6fc7559dd73`.
 
 ## DONE
 - PostgreSQL health signal based on real `CREATE TABLE IF NOT EXISTS` / `INSERT` / exact `SELECT` read-back of a unique per-run marker derived from `GITHUB_RUN_ID` and `GITHUB_RUN_ATTEMPT` — not a port ping.
@@ -52,7 +52,7 @@
 3. Continue the YTY MASTER cycle: IMPLEMENT → TEST → FIX → VERIFY → UPDATE DOCUMENTATION → SAVE REPORT → SAVE SKILL → CLEANUP → DONE → NEXT.
 
 ## Git branch / SHA
-`main` @ `34b6e02271ec6a6a88b68c8ff7f680588562575a` — one local commit on top of `61243929829695fb0d910866301de6fc7559dd73`, **not pushed** (awaiting owner approval). No tags.
+`main` @ `e373f8f4ad991eca6d5d13d6e731014ce0fc2044` — one local commit on top of `61243929829695fb0d910866301de6fc7559dd73`, **not pushed** (awaiting owner approval). No tags.
 
 ## Test / build results
 - 07.12.2026: `govulncheck -mode=binary` on both `gosu` binaries → exit 3 (`16.15`) vs exit 0 (`16.16`) — real execution, evidence above.
