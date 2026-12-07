@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
 
     env:
-      POSTGRES_IMAGE: postgres:16.15-alpine3.24
+      POSTGRES_IMAGE: postgres:16.16-alpine3.24
 
     outputs:
       raw_critical_count: ${{ steps.critical_policy.outputs.raw_critical_count }}
@@ -281,7 +281,7 @@ jobs:
           GOSU_TLS_COUNT: ${{ needs.postgres-image-security.outputs.gosu_tls_count }}
           OTHER_CRITICAL_COUNT: ${{ needs.postgres-image-security.outputs.other_critical_count }}
 
-          POSTGRES_IMAGE: postgres:16.15-alpine3.24
+          POSTGRES_IMAGE: postgres:16.16-alpine3.24
 
         run: |
           if [[ -z "$TELEGRAM_BOT_TOKEN" || -z "$TELEGRAM_CHAT_ID" ]]; then
